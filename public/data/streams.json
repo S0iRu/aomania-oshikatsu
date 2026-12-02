@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRU5DUmpZM1JERTBOak0xTkRSRFJqWQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGM0UkRVek1ESTBOME5EUWtJNE5qUQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUpCUkRRNU5qUTVNekkzTXpVM1JFTQ"
   },
   "scanned": {
@@ -18193,8 +18193,9 @@
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-02T09:05:11Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2026-12-02T14:00:14Z",
+      "durationSec": 17703,
+      "status": "past",
       "games": [
         "lol"
       ],
