@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGd6UmtJMk5rVkNRakUyT1VSRk1VRQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRVJCUmpBeU9ERkNSVEpCTUVaR05UWQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREkxTjBZeU0wTkVRamd4UVVWQ1FrVQ"
   },
   "scanned": {
@@ -18179,6 +18179,24 @@
       "status": "past",
       "games": [
         "APEX"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "T82xEq1GBdQ",
+      "videoId": "T82xEq1GBdQ",
+      "url": "https://www.youtube.com/watch?v=T82xEq1GBdQ",
+      "title": "【lol】にじクアドラ　黄【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/T82xEq1GBdQ/mqdefault.jpg?v=6b0fdd34",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-02T09:00:00Z",
+      "durationSec": 0,
+      "status": "upcoming",
+      "games": [
+        "lol"
       ],
       "tags": [],
       "isOwn": true
