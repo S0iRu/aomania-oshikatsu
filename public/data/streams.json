@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUUzTWpNM05EWkRRek13TWpReFFqVQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUkwTURNeVJEZEZRalZETkRVelFUZw",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUpCUkRRNU5qUTVNekkzTXpVM1JFTQ"
   },
   "scanned": {
@@ -18217,6 +18217,24 @@
       "status": "past",
       "games": [
         "lol"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "MYdtPNICS88",
+      "videoId": "MYdtPNICS88",
+      "url": "https://www.youtube.com/watch?v=MYdtPNICS88",
+      "title": "【APEX】渋ハルカスタム【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/MYdtPNICS88/mqdefault.jpg?v=6b1140ae",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-03T10:30:00Z",
+      "durationSec": 0,
+      "status": "upcoming",
+      "games": [
+        "APEX"
       ],
       "tags": [],
       "isOwn": true
