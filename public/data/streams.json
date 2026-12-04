@@ -1,8 +1,8 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRU0yT1RCRlFURTFOREF4UkRWQ1Jqaw",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREpDTVRWRk56WTBSRFJCTnpRNE4wSQ"
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUZCT1VZeU1rTkVPVEpHTmpnMFFqaw",
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREF4UlVVNFJVSXdORE0yTXpGRlJFRQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18253,6 +18253,24 @@
       "end": "2026-12-04T11:53:11Z",
       "durationSec": 11677,
       "status": "past",
+      "games": [
+        "lol"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "gNBYvwyD5xg",
+      "videoId": "gNBYvwyD5xg",
+      "url": "https://www.youtube.com/watch?v=gNBYvwyD5xg",
+      "title": "【lol】JG【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/gNBYvwyD5xg/mqdefault.jpg?v=6b12b82d",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-04T13:00:00Z",
+      "durationSec": 0,
+      "status": "upcoming",
       "games": [
         "lol"
       ],
