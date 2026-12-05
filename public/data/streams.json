@@ -2,7 +2,7 @@
   "backfillComplete": true,
   "resume": {
     "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRVUxT0RkQ1JqazJSRGhCUVRGRk1UWQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUZGTkRWQ09FSTROREJFTnpSRlFqWQ"
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGMzTWpSRU56Z3hRemRGUkVFd05qYw"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18309,8 +18309,9 @@
       "channelTitle": "にじさんじ",
       "shortName": "にじさんじ",
       "start": "2026-12-05T04:59:11Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2026-12-05T12:15:02Z",
+      "durationSec": 26151,
+      "status": "past",
       "games": [
         "本配信",
         "#にじクアドラ"
