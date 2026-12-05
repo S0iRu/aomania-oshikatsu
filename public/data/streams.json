@@ -1,8 +1,8 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFpFT1VFeU9EbEVRamN6UlRNeU1qWQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRFExT0RVMU9UVXhNamN5T1VaQ01rRQ"
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFV4T0RWRk1qWkVOakpETlRJMk1FSQ",
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREE0TkVRMlFrWXhOelkzTjBNd1FVUQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18274,6 +18274,24 @@
       "status": "past",
       "games": [
         "lol"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "MLFmJAyf-Zc",
+      "videoId": "MLFmJAyf-Zc",
+      "url": "https://www.youtube.com/watch?v=MLFmJAyf-Zc",
+      "title": "【#にじクアドラ】黄【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/MLFmJAyf-Zc/mqdefault.jpg?v=6b13911c",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-05T04:27:41Z",
+      "durationSec": 0,
+      "status": "live",
+      "games": [
+        "#にじクアドラ"
       ],
       "tags": [],
       "isOwn": true
