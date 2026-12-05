@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFREE0T0RSQ00wTkJSalF6TmtFMFJFUQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRVUxT0RkQ1JqazJSRGhCUVRGRk1UWQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUZGTkRWQ09FSTROREJFTnpSRlFqWQ"
   },
   "scanned": {
@@ -18283,18 +18283,42 @@
       "videoId": "MLFmJAyf-Zc",
       "url": "https://www.youtube.com/watch?v=MLFmJAyf-Zc",
       "title": "【#にじクアドラ】黄【小柳ロウ/にじさんじ】",
-      "thumbnail": "https://i.ytimg.com/vi/MLFmJAyf-Zc/mqdefault.jpg?v=6b13911c",
+      "thumbnail": "https://i.ytimg.com/vi/MLFmJAyf-Zc/mqdefault.jpg",
       "channelId": "UC6WFKwYptsxVue56Lx218vg",
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-05T04:27:41Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2026-12-05T11:02:18Z",
+      "durationSec": 23677,
+      "status": "past",
       "games": [
         "#にじクアドラ"
       ],
-      "tags": [],
+      "tags": [
+        "コラボ"
+      ],
       "isOwn": true
+    },
+    {
+      "id": "LYvKzvC2Lmo",
+      "videoId": "LYvKzvC2Lmo",
+      "url": "https://www.youtube.com/watch?v=LYvKzvC2Lmo",
+      "title": "【本配信】にじさんじ QUADRA BATTLE  -League of Legends-【#にじクアドラ】",
+      "thumbnail": "https://i.ytimg.com/vi/LYvKzvC2Lmo/mqdefault.jpg?v=6b0e4f32",
+      "channelId": "UCX7YkU9nEeaoZbkVLVajcMg",
+      "channelTitle": "にじさんじ",
+      "shortName": "にじさんじ",
+      "start": "2026-12-05T04:59:11Z",
+      "durationSec": 0,
+      "status": "live",
+      "games": [
+        "本配信",
+        "#にじクアドラ"
+      ],
+      "tags": [
+        "コラボ"
+      ],
+      "isOwn": false
     }
   ]
 }
