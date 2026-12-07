@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUUxTVVJeE9FVXlNRU0zTkVRME5rTQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGN3T0RFM05VUXpOVUl3TVRSRVFqRQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGN6TkRFMFJEWkRRa1JETmpZeFFqVQ"
   },
   "scanned": {
@@ -18353,6 +18353,24 @@
       "end": "2026-12-06T10:58:55Z",
       "durationSec": 20730,
       "status": "past",
+      "games": [
+        "APEX"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "rDhALWmXZ9w",
+      "videoId": "rDhALWmXZ9w",
+      "url": "https://www.youtube.com/watch?v=rDhALWmXZ9w",
+      "title": "【APEX】ランク【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/rDhALWmXZ9w/mqdefault.jpg?v=6b16188b",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-07T02:25:26Z",
+      "durationSec": 0,
+      "status": "live",
       "games": [
         "APEX"
       ],
