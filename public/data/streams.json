@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUkzTkVKRlFUQkVSRE01TTBJNE1USQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGd4UXpBM016Z3hPRU15UkVORFF6TQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRU01TURjMk5FSXhRVGc0TjBWRVJqSQ"
   },
   "scanned": {
@@ -18407,8 +18407,9 @@
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-08T12:13:24Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2026-12-08T18:25:42Z",
+      "durationSec": 22338,
+      "status": "past",
       "games": [
         "APEX"
       ],
