@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFE1TWpneE9VRTFRMEl5T0RnMk5EWQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRE5HTmprMU9ERXlRelE0TlVFd01UYw",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRU01TURjMk5FSXhRVGc0TjBWRVJqSQ"
   },
   "scanned": {
@@ -18412,6 +18412,24 @@
       "status": "past",
       "games": [
         "APEX"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "APE3yW5xa5w",
+      "videoId": "APE3yW5xa5w",
+      "url": "https://www.youtube.com/watch?v=APE3yW5xa5w",
+      "title": "【VALORANT】ランク【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/APE3yW5xa5w/mqdefault.jpg?v=6b18a7fd",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-09T01:00:00Z",
+      "durationSec": 0,
+      "status": "upcoming",
+      "games": [
+        "VALORANT"
       ],
       "tags": [],
       "isOwn": true
