@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRE5HTmprMU9ERXlRelE0TlVFd01UYw",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFF6TVRNME4wTkNNamt6UVVWQ1JrWQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRU01TURjMk5FSXhRVGc0TjBWRVJqSQ"
   },
   "scanned": {
@@ -18425,9 +18425,9 @@
       "channelId": "UC6WFKwYptsxVue56Lx218vg",
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
-      "start": "2026-12-09T01:00:00Z",
+      "start": "2026-12-09T01:05:12Z",
       "durationSec": 0,
-      "status": "upcoming",
+      "status": "live",
       "games": [
         "VALORANT"
       ],
