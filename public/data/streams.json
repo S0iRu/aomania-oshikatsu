@@ -1,8 +1,8 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGM1TVVFMU5URkRRemM1T1VORE1qUQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUkzTnpNd01qVkZORU00T1RsR1JrRQ"
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRVUzUlRjNFJVWTVPRVkzTXpBMFJqRQ",
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRE00T1RSRlJVVTNNMEk0TXpsRE9EQQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18429,6 +18429,24 @@
       "end": "2026-12-09T05:50:52Z",
       "durationSec": 17140,
       "status": "past",
+      "games": [
+        "VALORANT"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "HfS5HBBcAKA",
+      "videoId": "HfS5HBBcAKA",
+      "url": "https://www.youtube.com/watch?v=HfS5HBBcAKA",
+      "title": "【VALORANT】ランク→顔合わせ【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/HfS5HBBcAKA/mqdefault.jpg?v=6b1920d2",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-09T09:45:36Z",
+      "durationSec": 0,
+      "status": "live",
       "games": [
         "VALORANT"
       ],
