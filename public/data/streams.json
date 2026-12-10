@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGMzTnpKQlJUVXhOREl4TmtWQ01VWQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGc1TmpBeE5VTTRNRFZFUXpGRVJUTQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREUwTlRjNE5qWXlNVFF6T1RRNU1VTQ"
   },
   "scanned": {
@@ -18448,6 +18448,24 @@
       "end": "2026-12-09T17:57:28Z",
       "durationSec": 29512,
       "status": "past",
+      "games": [
+        "VALORANT"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "3TX6g6c8GFE",
+      "videoId": "3TX6g6c8GFE",
+      "url": "https://www.youtube.com/watch?v=3TX6g6c8GFE",
+      "title": "【VALORANT】緑とスクリム【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/3TX6g6c8GFE/mqdefault.jpg?v=6b1aa7bc",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-10T13:25:24Z",
+      "durationSec": 0,
+      "status": "live",
       "games": [
         "VALORANT"
       ],
