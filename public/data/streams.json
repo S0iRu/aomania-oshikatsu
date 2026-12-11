@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUZEUXpCRlJqTkNPVFE0T0VReVJVTQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGt6T0RNeE5UVTJSRVUwUXpnek9FWQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUUyUVRFNFEwWkJNVU0wTXpNelJVVQ"
   },
   "scanned": {
@@ -18497,13 +18497,14 @@
       "videoId": "wuc5TCAOjmU",
       "url": "https://www.youtube.com/watch?v=wuc5TCAOjmU",
       "title": "【VALORANT】にじクアドラスクリム【小柳ロウ/にじさんじ】",
-      "thumbnail": "https://i.ytimg.com/vi/wuc5TCAOjmU/mqdefault.jpg?v=6b1c0218",
+      "thumbnail": "https://i.ytimg.com/vi/wuc5TCAOjmU/mqdefault.jpg",
       "channelId": "UC6WFKwYptsxVue56Lx218vg",
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-11T14:14:16Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2026-12-11T16:15:24Z",
+      "durationSec": 7268,
+      "status": "past",
       "games": [
         "VALORANT"
       ],
