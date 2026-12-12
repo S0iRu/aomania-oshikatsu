@@ -2,7 +2,7 @@
   "backfillComplete": true,
   "resume": {
     "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRU00TlVJeFEwUkZOamsxTURCRk1VUQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUl5UVVRd05UVkZOekJHUWtVNU56VQ"
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUkyTmtOQ09FRTNPRVZETmpFMU1qZw"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18512,6 +18512,28 @@
       "isOwn": true
     },
     {
+      "id": "Vi9FgP8jlfA",
+      "videoId": "Vi9FgP8jlfA",
+      "url": "https://www.youtube.com/watch?v=Vi9FgP8jlfA",
+      "title": "【本配信】にじさんじ QUADRA BATTLE  -VALORANT- 【#にじクアドラ】",
+      "thumbnail": "https://i.ytimg.com/vi/Vi9FgP8jlfA/mqdefault.jpg?v=6b180847",
+      "channelId": "UCX7YkU9nEeaoZbkVLVajcMg",
+      "channelTitle": "にじさんじ",
+      "shortName": "にじさんじ",
+      "start": "2026-12-12T04:59:08Z",
+      "end": "2026-12-12T12:13:32Z",
+      "durationSec": 26064,
+      "status": "past",
+      "games": [
+        "本配信",
+        "#にじクアドラ"
+      ],
+      "tags": [
+        "コラボ"
+      ],
+      "isOwn": false
+    },
+    {
       "id": "W3zhSjIqnLE",
       "videoId": "W3zhSjIqnLE",
       "url": "https://www.youtube.com/watch?v=W3zhSjIqnLE",
@@ -18527,7 +18549,9 @@
       "games": [
         "VALORANT"
       ],
-      "tags": [],
+      "tags": [
+        "コラボ"
+      ],
       "isOwn": true
     }
   ]
