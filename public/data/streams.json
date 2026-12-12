@@ -1,8 +1,8 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGt3T1VaQ01VSTRNRUk0UmpKR1JqVQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUUyUVRFNFEwWkJNVU0wTXpNelJVVQ"
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFF5TlRBM01VRkJRa0UyUmtSQ1F6VQ",
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGxFTlVFM01qSTBRemN5UlRsRk4wUQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18505,6 +18505,24 @@
       "end": "2026-12-11T16:15:24Z",
       "durationSec": 7268,
       "status": "past",
+      "games": [
+        "VALORANT"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "W3zhSjIqnLE",
+      "videoId": "W3zhSjIqnLE",
+      "url": "https://www.youtube.com/watch?v=W3zhSjIqnLE",
+      "title": "【VALORANT】にじクアドラ本番【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/W3zhSjIqnLE/mqdefault.jpg?v=6b1ccfb3",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-12T04:45:00Z",
+      "durationSec": 0,
+      "status": "upcoming",
       "games": [
         "VALORANT"
       ],
