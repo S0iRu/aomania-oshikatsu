@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRU00TlVJeFEwUkZOamsxTURCRk1VUQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFU0UkRoR01ETkVPVVl6UlVSRk5VUQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRVU0UkRBM05VWkRORFpHUWtNMlJFWQ"
   },
   "scanned": {
@@ -18552,6 +18552,24 @@
       "tags": [
         "コラボ"
       ],
+      "isOwn": true
+    },
+    {
+      "id": "G7F2W60Lg3A",
+      "videoId": "G7F2W60Lg3A",
+      "url": "https://www.youtube.com/watch?v=G7F2W60Lg3A",
+      "title": "【VCR STORY】雪【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/G7F2W60Lg3A/mqdefault.jpg?v=6b1e54ac",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-13T08:25:52Z",
+      "durationSec": 0,
+      "status": "live",
+      "games": [
+        "VCR"
+      ],
+      "tags": [],
       "isOwn": true
     }
   ]
