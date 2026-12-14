@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGM0TURkQ1FqVXdSRUpCUTBNeU1FRQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUpCTnpkQlFrVkVOakV4T0RoQk9ERQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUZFUmpkRFFqY3lNamN6TVRORU16Zw"
   },
   "scanned": {
@@ -18567,6 +18567,24 @@
       "end": "2026-12-13T18:00:50Z",
       "durationSec": 34498,
       "status": "past",
+      "games": [
+        "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "U8NPJZ4Xhm0",
+      "videoId": "U8NPJZ4Xhm0",
+      "url": "https://www.youtube.com/watch?v=U8NPJZ4Xhm0",
+      "title": "【VCR STORY】初雪【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/U8NPJZ4Xhm0/mqdefault.jpg?v=6b1fb092",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-14T09:05:47Z",
+      "durationSec": 0,
+      "status": "live",
       "games": [
         "VCR"
       ],
