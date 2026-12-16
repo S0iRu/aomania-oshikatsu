@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGhFTVRNelJEZEVPVGxFTkRCR09VSQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRE5GTmtZeU5UUTJRekpEUmtGR09ESQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGxGTVRkQlFUWkZPRFExUXpaQ00wWQ"
   },
   "scanned": {
@@ -18621,8 +18621,9 @@
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-16T11:30:13Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2026-12-16T18:01:59Z",
+      "durationSec": 23506,
+      "status": "past",
       "games": [
         "VCR"
       ],
