@@ -1,8 +1,8 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUV4TXpneU1rVkNORVV6TnpnMVJVUQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGRHUVVFMFJqUTVNamN6UVVKR01qaw"
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGMwT1RRMU1USkJSVEk0TURrM04wTQ",
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGxGTVRkQlFUWkZPRFExUXpaQ00wWQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18605,6 +18605,24 @@
       "end": "2026-12-15T18:01:42Z",
       "durationSec": 32095,
       "status": "past",
+      "games": [
+        "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "IPctxAWfNOs",
+      "videoId": "IPctxAWfNOs",
+      "url": "https://www.youtube.com/watch?v=IPctxAWfNOs",
+      "title": "【VCR STORY】瑞雪【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/IPctxAWfNOs/mqdefault.jpg?v=6b227379",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-16T11:30:13Z",
+      "durationSec": 0,
+      "status": "live",
       "games": [
         "VCR"
       ],
