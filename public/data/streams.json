@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFkwTmpWRE16RkZNakZCTmpWR04wWQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFF5TkRBMk16STRORU16T1VJMVFqaw",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREU1UVVFek1EbEdRVGhDTmpBNE5ESQ"
   },
   "scanned": {
@@ -18635,7 +18635,7 @@
       "videoId": "QXu_0wA3_c8",
       "url": "https://www.youtube.com/watch?v=QXu_0wA3_c8",
       "title": "【VCR STORY】小雪【小柳ロウ/にじさんじ】",
-      "thumbnail": "https://i.ytimg.com/vi/QXu_0wA3_c8/mqdefault.jpg?v=6b23a39d",
+      "thumbnail": "https://i.ytimg.com/vi/QXu_0wA3_c8/mqdefault.jpg",
       "channelId": "UC6WFKwYptsxVue56Lx218vg",
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
@@ -18645,6 +18645,24 @@
       "status": "past",
       "games": [
         "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "mJJaFzp3KW0",
+      "videoId": "mJJaFzp3KW0",
+      "url": "https://www.youtube.com/watch?v=mJJaFzp3KW0",
+      "title": "【APEX】化研マテリアルCUP【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/mJJaFzp3KW0/mqdefault.jpg?v=6b23c0e3",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-17T11:11:57Z",
+      "durationSec": 0,
+      "status": "live",
+      "games": [
+        "APEX"
       ],
       "tags": [],
       "isOwn": true
