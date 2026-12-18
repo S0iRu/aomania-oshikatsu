@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRVkxTWpZeU9ERTJOVEEwTWpKRE16VQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFREJDUXpnM1JrVTNPVFF5TlRNNE5qYw",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUkwTUROQlEwRTFNMFJGT1RRME5rTQ"
   },
   "scanned": {
@@ -18730,11 +18730,30 @@
       "videoId": "Q_mshNazYUE",
       "url": "https://www.youtube.com/watch?v=Q_mshNazYUE",
       "title": "【VCR STORY】ブースティング雪【小柳ロウ/にじさんじ】",
-      "thumbnail": "https://i.ytimg.com/vi/Q_mshNazYUE/mqdefault.jpg?v=6b252a81",
+      "thumbnail": "https://i.ytimg.com/vi/Q_mshNazYUE/mqdefault.jpg",
       "channelId": "UC6WFKwYptsxVue56Lx218vg",
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-18T12:48:33Z",
+      "end": "2026-12-18T18:01:33Z",
+      "durationSec": 18780,
+      "status": "past",
+      "games": [
+        "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "3UftK3ipcqw",
+      "videoId": "3UftK3ipcqw",
+      "url": "https://www.youtube.com/watch?v=3UftK3ipcqw",
+      "title": "【VCR STORY】放課後練習雪【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/3UftK3ipcqw/mqdefault.jpg?v=6b2577eb",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-18T18:15:55Z",
       "durationSec": 0,
       "status": "live",
       "games": [
