@@ -1,8 +1,8 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRVJHTkRWRFJFWTROelZGTXpSRE1EQQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRE5HTlRkQlFqUTVSVGRFUlRVMVFUVQ"
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRU0yTmtZMU9UYzJOVU0yTURBeU0wSQ",
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRUkwTUROQlEwRTFNMFJGT1RRME5rTQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18711,15 +18711,34 @@
       "videoId": "Fxi5HVGCnL4",
       "url": "https://www.youtube.com/watch?v=Fxi5HVGCnL4",
       "title": "【APEX】スクリム【小柳ロウ/にじさんじ】",
-      "thumbnail": "https://i.ytimg.com/vi/Fxi5HVGCnL4/mqdefault.jpg?v=6b251123",
+      "thumbnail": "https://i.ytimg.com/vi/Fxi5HVGCnL4/mqdefault.jpg",
       "channelId": "UC6WFKwYptsxVue56Lx218vg",
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-18T11:02:17Z",
+      "end": "2026-12-18T12:36:55Z",
+      "durationSec": 5678,
+      "status": "past",
+      "games": [
+        "APEX"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "Q_mshNazYUE",
+      "videoId": "Q_mshNazYUE",
+      "url": "https://www.youtube.com/watch?v=Q_mshNazYUE",
+      "title": "【VCR STORY】ブースティング雪【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/Q_mshNazYUE/mqdefault.jpg?v=6b252a81",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-18T12:48:33Z",
       "durationSec": 0,
       "status": "live",
       "games": [
-        "APEX"
+        "VCR"
       ],
       "tags": [],
       "isOwn": true
