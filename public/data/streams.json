@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFpHUWtNNFJEYzVRVUV4T0RWRlJEZw",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRU00TWpOQ09UUXlNVU5DTXpCR09URQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREU1UVVFek1EbEdRVGhDTmpBNE5ESQ"
   },
   "scanned": {
@@ -18681,6 +18681,24 @@
       "end": "2026-12-17T18:01:06Z",
       "durationSec": 8941,
       "status": "past",
+      "games": [
+        "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "XXpxW5CgBA8",
+      "videoId": "XXpxW5CgBA8",
+      "url": "https://www.youtube.com/watch?v=XXpxW5CgBA8",
+      "title": "【VCR STORY】ブースティング雪【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/XXpxW5CgBA8/mqdefault.jpg?v=6b24f47a",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-18T09:00:00Z",
+      "durationSec": 0,
+      "status": "upcoming",
       "games": [
         "VCR"
       ],
