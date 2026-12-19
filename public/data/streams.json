@@ -1,8 +1,8 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRFpGUlRBNFFUTXhNalJGUkVNNU16SQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRVU0T1RBelJEaEZSVGd4TkVRNU5FSQ"
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGd6UmpoRlJFVkZORGd3TXpNek1rSQ",
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGxHUkRSQ09EaEdSVGszTWpnMlFrVQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18759,6 +18759,24 @@
       "status": "past",
       "games": [
         "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "IGhJ4GsRpek",
+      "videoId": "IGhJ4GsRpek",
+      "url": "https://www.youtube.com/watch?v=IGhJ4GsRpek",
+      "title": "【APEX】Peace祭【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/IGhJ4GsRpek/mqdefault.jpg?v=6b263349",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-19T07:45:00Z",
+      "durationSec": 0,
+      "status": "upcoming",
+      "games": [
+        "APEX"
       ],
       "tags": [],
       "isOwn": true
