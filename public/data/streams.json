@@ -1,8 +1,8 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUZFTVRoRlJEZEJSRFZDUTBOQk5UQQ",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREJET0VVMk5ESkZPRVE0UmtaR00wUQ"
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUU0UmtGQ1JVVkRNVGs1UmpnMk5qZw",
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRVkzUmpFelJqbENORUZDTmpjeU16SQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -18806,15 +18806,34 @@
       "videoId": "d9TfINWgE_s",
       "url": "https://www.youtube.com/watch?v=d9TfINWgE_s",
       "title": "【APEX】Peace祭【小柳ロウ/にじさんじ】",
-      "thumbnail": "https://i.ytimg.com/vi/d9TfINWgE_s/mqdefault.jpg?v=6b276814",
+      "thumbnail": "https://i.ytimg.com/vi/d9TfINWgE_s/mqdefault.jpg",
       "channelId": "UC6WFKwYptsxVue56Lx218vg",
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-20T05:52:02Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2026-12-20T08:30:32Z",
+      "durationSec": 9510,
+      "status": "past",
       "games": [
         "APEX"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "2FBl2QVZpWE",
+      "videoId": "2FBl2QVZpWE",
+      "url": "https://www.youtube.com/watch?v=2FBl2QVZpWE",
+      "title": "【VCR STORY】花弁雪【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/2FBl2QVZpWE/mqdefault.jpg?v=6b2797ec",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-20T09:00:00Z",
+      "durationSec": 0,
+      "status": "upcoming",
+      "games": [
+        "VCR"
       ],
       "tags": [],
       "isOwn": true
