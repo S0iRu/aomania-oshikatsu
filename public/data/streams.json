@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUkxT1VGQ1FrVTNNREE1TkVaR1JrUQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRUZFTVRoRlJEZEJSRFZDUTBOQk5UQQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRVkxTlRsR1JURkNSa1pDTmpRNU1ERQ"
   },
   "scanned": {
@@ -18797,6 +18797,24 @@
       "status": "past",
       "games": [
         "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "d9TfINWgE_s",
+      "videoId": "d9TfINWgE_s",
+      "url": "https://www.youtube.com/watch?v=d9TfINWgE_s",
+      "title": "【APEX】Peace祭【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/d9TfINWgE_s/mqdefault.jpg?v=6b276814",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-20T05:52:02Z",
+      "durationSec": 0,
+      "status": "live",
+      "games": [
+        "APEX"
       ],
       "tags": [],
       "isOwn": true
