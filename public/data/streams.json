@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGRHTkRoQk5FWkZSVU01TTBFMFF6RQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFREpETnpjNVJqZERORGcxUkRWRk1qYw",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGcyT1VSRk1FTXlNRGMwTVRoQlFVTQ"
   },
   "scanned": {
@@ -18882,13 +18882,14 @@
       "videoId": "aUdFWEUzuZA",
       "url": "https://www.youtube.com/watch?v=aUdFWEUzuZA",
       "title": "【VCR STORY】回雪【小柳ロウ/にじさんじ】",
-      "thumbnail": "https://i.ytimg.com/vi/aUdFWEUzuZA/mqdefault.jpg?v=6b2ce587",
+      "thumbnail": "https://i.ytimg.com/vi/aUdFWEUzuZA/mqdefault.jpg",
       "channelId": "UC6WFKwYptsxVue56Lx218vg",
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2026-12-24T09:36:13Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2026-12-24T18:00:50Z",
+      "durationSec": 30277,
+      "status": "past",
       "games": [
         "VCR"
       ],
