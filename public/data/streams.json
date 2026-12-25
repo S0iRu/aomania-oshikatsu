@@ -2,7 +2,7 @@
   "backfillComplete": true,
   "resume": {
     "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFREpETnpjNVJqZERORGcxUkRWRk1qYw",
-    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRGcyT1VSRk1FTXlNRGMwTVRoQlFVTQ"
+    "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREJHTVRRek4wUkdNRVZGTWtJMFJqUQ"
   },
   "scanned": {
     "UC6WFKwYptsxVue56Lx218vg": true,
@@ -17292,9 +17292,7 @@
       "games": [
         "OW"
       ],
-      "tags": [
-        "コラボ"
-      ],
+      "tags": [],
       "isOwn": true
     },
     {
