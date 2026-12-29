@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRVpGUkRaR09ESTVSakU1TlRVM04wSQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRE0wUlRRMFFUUTRNalF3TURaRE9VTQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFREpCT0RkRU9UUkVRVFUxUmpCQlF6SQ"
   },
   "scanned": {
@@ -18964,6 +18964,24 @@
       "end": "2026-12-28T18:01:11Z",
       "durationSec": 31236,
       "status": "past",
+      "games": [
+        "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "cVkQY3UDfQc",
+      "videoId": "cVkQY3UDfQc",
+      "url": "https://www.youtube.com/watch?v=cVkQY3UDfQc",
+      "title": "【VCR STORY】六花【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/cVkQY3UDfQc/mqdefault.jpg?v=6b3376f1",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2026-12-29T09:09:26Z",
+      "durationSec": 0,
+      "status": "live",
       "games": [
         "VCR"
       ],
