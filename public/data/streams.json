@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRE5GT1RjNVFUWXhRVFJHUWpaRk9VRQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGsxTlVRelJqUkRNa1pEUlRjd1JVSQ",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRVpCUlVNeE1EbEdSVU0xTjBZMk1VUQ"
   },
   "scanned": {
@@ -19000,6 +19000,24 @@
       "status": "past",
       "games": [
         "VCR"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "z2PW2yFf44A",
+      "videoId": "z2PW2yFf44A",
+      "url": "https://www.youtube.com/watch?v=z2PW2yFf44A",
+      "title": "【タルコフ】知識ゼロ【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/z2PW2yFf44A/mqdefault.jpg?v=6b376cad",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2027-01-01T09:23:48Z",
+      "durationSec": 0,
+      "status": "live",
+      "games": [
+        "タルコフ"
       ],
       "tags": [],
       "isOwn": true
