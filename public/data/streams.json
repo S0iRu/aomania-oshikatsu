@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFREF6TjBJd016TXlRVFl4UWpNeVF6aw",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFREpCT0VaQ1JFWTJSVE0zUmpBeE9UZw",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRVpCUlVNeE1EbEdSVU0xTjBZMk1VUQ"
   },
   "scanned": {
@@ -19014,8 +19014,9 @@
       "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
       "shortName": "小柳ロウ",
       "start": "2027-01-01T09:23:48Z",
-      "durationSec": 0,
-      "status": "live",
+      "end": "2027-01-01T17:23:07Z",
+      "durationSec": 28759,
+      "status": "past",
       "games": [
         "タルコフ"
       ],
