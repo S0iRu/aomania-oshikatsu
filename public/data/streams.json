@@ -1,7 +1,7 @@
 {
   "backfillComplete": true,
   "resume": {
-    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGRGTnpFNVF6aEJPRGN6TXpnMk5qTQ",
+    "UC6WFKwYptsxVue56Lx218vg": "EAAaHlBUOkNHUWlFRGxCT0RjeE56a3lRVEk1T0RoRVJqYw",
     "UCX7YkU9nEeaoZbkVLVajcMg": "EAAaHlBUOkNHUWlFRVZDTnpJMFEwTTRPVUl5UkVJeE4wRQ"
   },
   "scanned": {
@@ -19019,6 +19019,24 @@
       "status": "past",
       "games": [
         "タルコフ"
+      ],
+      "tags": [],
+      "isOwn": true
+    },
+    {
+      "id": "GSFJFAMkBek",
+      "videoId": "GSFJFAMkBek",
+      "url": "https://www.youtube.com/watch?v=GSFJFAMkBek",
+      "title": "【シャドバ】カドゲ【小柳ロウ/にじさんじ】",
+      "thumbnail": "https://i.ytimg.com/vi/GSFJFAMkBek/mqdefault.jpg?v=6b38b895",
+      "channelId": "UC6WFKwYptsxVue56Lx218vg",
+      "channelTitle": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "shortName": "小柳ロウ",
+      "start": "2027-01-02T08:52:24Z",
+      "durationSec": 0,
+      "status": "live",
+      "games": [
+        "シャドバ"
       ],
       "tags": [],
       "isOwn": true
